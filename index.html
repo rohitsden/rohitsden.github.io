@@ -1,144 +1,63 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Rohit Menon</title>
-    <meta name="description" content="Rohit Menon — connect on LinkedIn, Substack, or GitHub.">
-    <meta name="author" content="Rohit Menon">
-
-    <meta property="og:title" content="Rohit Menon">
-    <meta property="og:description" content="Connect with Rohit Menon.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.rohitmenon.com/">
-    <meta property="og:image" content="https://www.rohitmenon.com/images/rohitmenon.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="apple-touch-icon" sizes="180x180" href="./images/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="./images/favicon/site.webmanifest">
-
-    <style>
-        :root {
-            --bg: #f8f6f1;
-            --card: #fffdf8;
-            --ink: #1f1c18;
-            --muted: #6f6860;
-            --line: #e2d9cb;
-            --link: #245f87;
-        }
-
-        * { box-sizing: border-box; }
-
-        body {
-            min-height: 100vh;
-            margin: 0;
-            display: grid;
-            place-items: center;
-            padding: 24px;
-            background: var(--bg);
-            color: var(--ink);
-            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        main {
-            width: min(100%, 860px);
-            display: grid;
-            grid-template-columns: 220px minmax(0, 1fr);
-            gap: clamp(28px, 6vw, 64px);
-            align-items: center;
-            padding: clamp(28px, 6vw, 56px);
-            border: 1px solid var(--line);
-            border-radius: 28px;
-            background: var(--card);
-        }
-
-        img {
-            width: 220px;
-            height: 220px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 8px solid #f1eadf;
-        }
-
-        h1 {
-            margin: 0;
-            font-size: clamp(2.2rem, 6vw, 4rem);
-            line-height: 1;
-            letter-spacing: -0.055em;
-        }
-
-        p {
-            max-width: 520px;
-            margin: 18px 0 0;
-            color: var(--muted);
-            font-size: 1.05rem;
-            line-height: 1.65;
-        }
-
-        .links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 30px;
-        }
-
-        a {
-            color: var(--link);
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        .links a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 44px;
-            padding: 10px 16px;
-            border: 1px solid var(--line);
-            border-radius: 999px;
-            background: #ffffff;
-        }
-
-        a:hover { text-decoration: underline; }
-
-        @media (max-width: 720px) {
-            main {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-
-            img {
-                width: 180px;
-                height: 180px;
-                margin: 0 auto;
-            }
-
-            p { margin-left: auto; margin-right: auto; }
-            .links { justify-content: center; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohit Menon | Customer Success &amp; Support</title>
+<meta name="description" content="Rohit Menon is a customer success and support leader working across enterprise technology and AI.">
+<meta property="og:title" content="Rohit Menon">
+<meta property="og:description" content="Customer Success, Support and AI">
+<meta property="og:image" content="https://www.rohitmenon.com/images/rohitmenon.png">
+<link rel="icon" href="https://www.rohitmenon.com/images/favicon/favicon-32x32.png">
+<style>
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:#fff; color:#222c34; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-size:16px; line-height:1.65; }
+.wrap { width:min(900px,calc(100% - 48px)); margin:0 auto; }
+a { color:#31566e; text-underline-offset:4px; } a:hover { color:#142e40; } a:focus-visible { outline:2px solid #31566e; outline-offset:4px; }
+.skip { position:absolute; left:-9999px; } .skip:focus { left:24px; top:8px; background:white; z-index:1; padding:8px; }
+header { border-bottom:1px solid #e6eaed; } .nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.name { color:#222c34; text-decoration:none; font-weight:650; } nav { display:flex; flex-wrap:wrap; gap:24px; font-size:.9rem; } nav a { color:#58656e; text-decoration:none; } nav a:hover { color:#222c34; }
+.intro { display:grid; grid-template-columns:minmax(0,1fr) 180px; gap:72px; align-items:start; padding:72px 0 64px; }
+h1,h2,h3,p { margin-top:0; } h1 { font-size:clamp(2.35rem,4vw,3.25rem); letter-spacing:-.04em; line-height:1.1; font-weight:650; margin-bottom:12px; }
+.role { color:#58656e; margin-bottom:24px; font-size:1.05rem; } .intro p:not(.role) { max-width:610px; font-size:1.08rem; }
+.links { display:flex; flex-wrap:wrap; gap:20px; margin-top:24px; font-size:.95rem; font-weight:600; }
+.photo { margin:0; } .photo img { display:block; width:100%; height:auto; border-radius:6px; } .photo figcaption { color:#68747c; font-size:.78rem; margin-top:8px; }
+section { border-top:1px solid #e6eaed; padding:52px 0; } .section-grid { display:grid; grid-template-columns:180px minmax(0,1fr); gap:72px; }
+h2 { font-size:1rem; font-weight:650; margin:3px 0 0; } .content p { margin-bottom:16px; } .content p:last-child { margin-bottom:0; }
+.item { padding:0 0 24px; margin-bottom:24px; border-bottom:1px solid #e6eaed; } .item:last-child { padding:0; margin:0; border:0; }
+.item h3 { font-size:1rem; font-weight:650; margin:0 0 2px; } .meta { color:#68747c; font-size:.88rem; margin-bottom:8px; } .item p { color:#4d5962; margin:0; }
+.writing a { font-weight:650; } .writing p { margin-top:7px; }
+footer { border-top:1px solid #e6eaed; color:#68747c; font-size:.85rem; padding:26px 0 40px; }
+@media (max-width:650px) { .wrap { width:calc(100% - 40px); } .nav { padding:20px 0; align-items:flex-start; flex-direction:column; gap:12px; } nav { gap:18px; } .intro { grid-template-columns:1fr; gap:28px; padding:48px 0; } .photo { max-width:180px; } .section-grid { grid-template-columns:1fr; gap:20px; } section { padding:40px 0; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
 </head>
-
 <body>
-    <main>
-        <img src="./images/rohitmenon.png" alt="Rohit Menon">
-        <section aria-label="Connect with Rohit Menon">
-            <h1>Rohit Menon</h1>
-            <p>Customer Success and Support leader. Based in Cary, NC.</p>
-            <div class="links">
-                <a href="https://www.linkedin.com/in/rohit-menon-61b80521/" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://themanagersprism.substack.com/" target="_blank" rel="noopener">Substack</a>
-                <a href="https://github.com/rohitsden" target="_blank" rel="noopener">GitHub</a>
-            </div>
-        </section>
-    </main>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="name" href="#top">Rohit Menon</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#writing">Writing</a><a href="#connect">Connect</a></nav></div></header>
+<main class="wrap" id="main">
+<div class="intro" id="top"><div>
+<h1>Rohit Menon</h1>
+<p class="role">Customer Success &amp; Support &middot; AI</p>
+<p>I lead Customer Success and Support at Cerebras Systems. Over 18+ years, I have built and led enterprise support teams across Cerebras, Databricks, Cloudera and Hortonworks.</p>
+<div class="links"><a href="https://www.linkedin.com/in/rohitmenon-ai/">LinkedIn &rarr;</a><a href="#writing">My writing &darr;</a></div>
+</div><figure class="photo"><img src="https://www.rohitmenon.com/images/rohitmenon.png" alt="Rohit Menon"><figcaption>Cary, North Carolina</figcaption></figure></div>
+<section id="about"><div class="section-grid"><h2>About</h2><div class="content">
+<p>My work centers on operational excellence, scaling support with AI, partnering with Engineering and Product, and developing support leaders.</p>
+<p>I believe strong support and success organizations drive not just customer retention, but product innovation.</p>
+</div></div></section>
+<section id="experience"><div class="section-grid"><h2>Experience</h2><div class="content">
+<div class="item"><h3>Cerebras Systems</h3><div class="meta">Head of Customer Success &amp; Support &middot; Current</div><p>Building and leading the Customer Success &amp; Support organization.</p></div>
+<div class="item"><h3>Databricks</h3><div class="meta">Customer Support &amp; Backline Engineering &middot; 2022&ndash;2025</div><p>Led an organization of 50+ technical engineers and deflected 30% of escalations that would otherwise have reached core engineering.</p></div>
+<div class="item"><h3>Cloudera &amp; Hortonworks</h3><div class="meta">Earlier experience</div><p>Enterprise support leadership across big data and cloud ecosystems.</p></div>
+</div></div></section>
+<section id="writing"><div class="section-grid"><h2>Writing</h2><div class="content writing">
+<div class="item"><a href="https://www.themanagersprism.com/">The Manager's Prism &rarr;</a><p>A toolbox of resources and strategies for leaders, managers and aspiring managers to build and lead high-output, satisfied teams.</p></div>
+<div class="item"><a href="https://postsalesradar.substack.com/">Post-Sales Radar &rarr;</a><p>Exploring customer success and support in the age of superintelligence.</p></div>
+</div></div></section>
+<section id="connect"><div class="section-grid"><h2>Connect</h2><div class="content"><p><a href="https://www.linkedin.com/in/rohitmenon-ai/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://github.com/rohitsden">GitHub</a></p></div></div></section>
+</main>
+<footer><div class="wrap">Rohit Menon &nbsp; / &nbsp; Cary, NC</div></footer>
 </body>
-
 </html>
